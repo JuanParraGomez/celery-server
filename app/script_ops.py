@@ -18,7 +18,7 @@ from redis.exceptions import RedisError
 from app.config import settings
 
 ALLOWED_SCRIPT_DIRS = {
-    "backup": Path("/home/juan/Documents/scripts/backup"),
+    "backup": Path("/home/juan/Documents/infra-scripts/backup"),
     "deploy": Path("/home/juan/Documents/scripts/deploy"),
     "maintenance": Path("/home/juan/Documents/scripts/maintenance"),
 }
@@ -46,6 +46,7 @@ SSH_DANGEROUS_PATTERNS = [
 ]
 ALLOWED_ABSOLUTE_PREFIXES = [
     "/home/juan/Documents/scripts/",
+    "/home/juan/Documents/infra-scripts/",
     "/home/juan/Documents/logs",
     "/home/juan/Documents/.env",
     "/tmp",

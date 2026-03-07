@@ -28,7 +28,7 @@ def script_requirements() -> dict[str, Any]:
         "summary": "Paste only shell script content. The system validates and stores it under allowed folders.",
         "allowed_categories": ["backup", "deploy", "maintenance"],
         "allowed_script_paths": [
-            "/home/juan/Documents/scripts/backup/",
+            "/home/juan/Documents/infra-scripts/backup/",
             "/home/juan/Documents/scripts/deploy/",
             "/home/juan/Documents/scripts/maintenance/",
         ],

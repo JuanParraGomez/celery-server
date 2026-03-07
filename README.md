@@ -101,9 +101,13 @@ Estados posibles: `PENDING`, `STARTED`, `SUCCESS`, `FAILURE`, `RETRY`.
 
 Rutas permitidas para scripts:
 
-- `/home/juan/Documents/scripts/backup/`
+- `/home/juan/Documents/infra-scripts/backup/`
 - `/home/juan/Documents/scripts/deploy/`
 - `/home/juan/Documents/scripts/maintenance/`
+
+Politica aplicada:
+- categoria `backup` se guarda en `infra-scripts/backup` (versionado Git)
+- categorias `deploy` y `maintenance` se guardan en `scripts/` (runtime local)
 
 Reglas clave de seguridad:
 
